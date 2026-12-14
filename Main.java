@@ -94,7 +94,7 @@ public class Main {
                 if(o<=qun){
                     return o;
                 }
-                System.out.println("IDHA KOODA PATHU PODAMUDIYANA....\nI REPEAT AGAIN");
+                System.out.println("ID MISMATCH\nI REPEAT AGAIN");
             }
         
     }
