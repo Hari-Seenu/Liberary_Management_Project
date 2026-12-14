@@ -80,7 +80,7 @@ public class Main {
             if(o==1 || o==0){
                 return o;
             }
-            System.out.println("IDHA KOODA PATHU PODAMUDIYANA....\nI REPEAT AGAIN");
+            System.out.println("COUNT MISMATCH\nI REPEAT AGAIN");
         }
         
 
